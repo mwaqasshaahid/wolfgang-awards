@@ -1,0 +1,126 @@
+.award-card {
+    display: grid;
+    grid-template-columns: 32% 1fr 50px;
+    min-height: 480px;
+    border-top: 1px solid #111;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.4s ease;
+  }
+  
+  .award-card:last-child {
+    border-bottom: 1px solid #111;
+  }
+  
+  .award-visual {
+    padding: 25px;
+    overflow: hidden;
+  }
+  
+  .award-visual img {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    object-fit: cover;
+    display: block;
+    transition:
+      transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+      filter 0.5s ease;
+  }
+  
+  .award-details {
+    padding: 50px 55px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .award-title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  
+  .award-title-row h3 {
+    margin: 0;
+    max-width: 700px;
+    font-size: clamp(42px, 5vw, 78px);
+    line-height: 0.9;
+    letter-spacing: -4px;
+    font-weight: 800;
+  }
+  
+  .award-title-row span {
+    font-size: 13px;
+    font-weight: 700;
+  }
+  
+  .award-info {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+  
+  .award-column h4 {
+    margin: 0 0 20px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .award-column p {
+    margin: 0 0 8px;
+    max-width: 430px;
+    font-size: 15px;
+    line-height: 1.25;
+  }
+  
+  .award-number {
+    padding-top: 55px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  .award-card:hover {
+    background: #111;
+    color: #f4f2ed;
+  }
+  
+  .award-card:hover .award-visual img {
+    transform: scale(1.06);
+    filter: grayscale(100%);
+  }
+  
+  @media (max-width: 800px) {
+    .award-card {
+      grid-template-columns: 1fr;
+    }
+  
+    .award-visual {
+      padding: 15px;
+    }
+  
+    .award-visual img {
+      min-height: 300px;
+    }
+  
+    .award-details {
+      padding: 30px 20px 45px;
+    }
+  
+    .award-title-row h3 {
+      font-size: 48px;
+      letter-spacing: -2px;
+    }
+  
+    .award-info {
+      margin-top: 60px;
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+  
+    .award-number {
+      display: none;
+    }
+  }
