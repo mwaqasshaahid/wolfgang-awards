@@ -1,16 +1,87 @@
-# React + Vite
+# Wolfgang Digital Awards
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simplified React recreation of the Wolfgang Digital Awards page.
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://wolfgang-awards.vercel.app/
 
-## React Compiler
+## GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://github.com/mwaqasshaahid/wolfgang-awards
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Awards for 2024 and 2025
+- Three awards per year
+- Award group filtering
+- Filtering works across both years
+- Responsive layout
+- Hover interactions on award groups
+- Static award data
+- React component-based structure
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mwaqasshaahid/wolfgang-awards.git
+
+Move into the project:
+
+cd wolfgang-awards
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+Open the local URL shown in the terminal, usually:
+
+http://localhost:5173
+Build for Production
+npm run build
+Technologies Used
+React
+Vite
+JavaScript
+CSS
+Git
+GitHub
+Vercel
+Project Structure
+src/
+├── components/
+│   ├── AwardCard.jsx
+│   ├── AwardCard.css
+│   └── YearSection.jsx
+├── data/
+│   └── awards.js
+├── App.jsx
+├── App.css
+└── index.css
+Data
+
+Award information is stored as static data in src/data/awards.js.
+
+No CMS, API, database, or backend is used.
+
+State and Filtering
+
+The selected award group is managed with React's useState.
+
+The awards array is filtered based on the selected group and displayed under the relevant year.
+
+Component Structure
+
+The page is split into reusable React components.
+
+AwardCard displays an individual award group.
+
+YearSection displays awards belonging to a specific year.
+
+App handles the main page layout, filter state, and award filtering.
