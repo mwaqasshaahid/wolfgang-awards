@@ -10,7 +10,7 @@ html {
 
 body {
   margin: 0;
-  background: #f3f1eb;
+  background: #fff;
   color: #111;
   font-family: "DM Sans", Arial, sans-serif;
 }
@@ -37,7 +37,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #111;
+  border-bottom: 1px solid #ddd;
 }
 
 .logo {
@@ -81,17 +81,19 @@ a {
 }
 
 .hero h1 {
-  margin: 100px 0 70px;
-  font-size: clamp(90px, 16vw, 250px);
+  margin: 70px 0 100px;
+  font-size: 100px;
   line-height: 0.75;
-  letter-spacing: -12px;
   font-weight: 700;
+  color: #073b39;
+  text-transform: uppercase;
+  letter-spacing: 11px;
 }
 
 .hero-bottom {
   display: grid;
   grid-template-columns: 58% 42%;
-  align-items: end;
+  align-items: center;
 }
 
 .hero-image {
@@ -121,8 +123,8 @@ a {
 
 .filter-section {
   padding: 35px 45px;
-  border-top: 1px solid #111;
-  border-bottom: 1px solid #111;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -150,7 +152,7 @@ a {
 .filter-control select {
   min-width: 270px;
   padding: 15px 20px;
-  border: 1px solid #111;
+  border: 1px solid #ddd;
   border-radius: 0;
   background: transparent;
   color: #111;
@@ -160,11 +162,15 @@ a {
 }
 
 .awards-section {
-  padding: 90px 45px 130px;
+  padding: 90px 45px;
 }
 
 .year-section {
   margin-bottom: 120px;
+}
+
+.year-section:last-child {
+  margin-bottom: 0px;
 }
 
 .year-heading {
@@ -172,7 +178,7 @@ a {
   justify-content: space-between;
   align-items: flex-end;
   padding-bottom: 30px;
-  border-bottom: 1px solid #111;
+  border-bottom: 1px solid #ddd;
 }
 
 .year-heading span {
@@ -182,6 +188,7 @@ a {
 
 .year-heading h2 {
   margin: 0;
+  color: #073b39;
   font-size: clamp(80px, 12vw, 180px);
   line-height: 0.7;
   letter-spacing: -9px;
@@ -230,7 +237,7 @@ a {
 
 .footer {
   padding: 70px 45px 30px;
-  background: #111;
+  background: #073b39;
   color: #f3f1eb;
   border-top: 1px solid #f3f1eb;
 }
@@ -258,7 +265,7 @@ a {
   display: flex;
   justify-content: space-between;
   padding-top: 25px;
-  border-top: 1px solid #555;
+  border-top: 1px solid #fff;
   font-size: 11px;
 }
 
